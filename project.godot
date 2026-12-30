@@ -18,8 +18,13 @@ FtueController="*res://core/systems/ftue_controller.gd"
 [display]
 window/size/viewport_width=420
 window/size/viewport_height=420
+window/size/window_width_override=520
+window/size/window_height_override=520
 window/size/transparent=true
 window/per_pixel_transparency/allowed=true
+window/stretch/mode="canvas_items"
+window/stretch/aspect="keep"
+window/handheld/orientation=1
 
 [rendering]
 renderer/rendering_method="gl_compatibility"
