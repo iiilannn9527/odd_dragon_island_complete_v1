@@ -35,8 +35,8 @@ func clear_slots() -> void:
     _refresh_ui()
 
 func _refresh_ui() -> void:
-    var s0 := ESSENCE_LABELS.get(selected_slots[0], "[空]")
-    var s1 := ESSENCE_LABELS.get(selected_slots[1], "[空]")
+    var s0: String = String(ESSENCE_LABELS.get(selected_slots[0], "[空]"))
+    var s1: String = String(ESSENCE_LABELS.get(selected_slots[1], "[空]"))
     if lbl_slots:
         lbl_slots.text = "召唤阵：%s + %s" % [s0, s1]
     var pity := int(SaveManager.state.get("pity_counter", 0))
@@ -54,7 +54,8 @@ func _refresh_ui() -> void:
             if match_sp.is_empty():
                 lbl_preview.text = "配方感应：该组合为 P2 预留配方，将随机召唤常见奇异龙"
             else:
-                var known := SaveManager.state.get("discovered", []).has(match_sp["id"])
+                var disc: Array = SaveManager.state.get("discovered", [])
+                var known: bool = disc.has(match_sp["id"])
                 lbl_preview.text = "配方感应：%s" % (match_sp["name"] if known else "❓ 未收录神秘奇异龙")
 
 func _find_exact_recipe(e1: String, e2: String) -> Dictionary:
