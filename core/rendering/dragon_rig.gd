@@ -1,6 +1,5 @@
 extends Node2D
-## Unified Dragon Rig Controller (Alpha-0.03: Godot 4 Native Skeleton2D + Dynamic Slot Dress-Up)
-## Supports 4 mother skeletons (rig_biped implemented in W3 D2; quad/serpent/wyvern fallback cleanly).
+## Unified Dragon Rig Controller (Alpha-0.05 RC4: Godot 4.3 Native Skeleton2D + Dynamic Slot Dress-Up)
 
 @export var species_id: String = "DRG_01"
 @export_range(1, 3) var stage: int = 1
@@ -34,7 +33,7 @@ func _load_attachments_db() -> void:
 func apply_config(species_cfg: Dictionary, palette_cfg: Dictionary) -> void:
     _load_attachments_db()
     species_id = String(species_cfg.get("id", species_id))
-    var rig_id: String = String(species_cfg.get("rig_id", "rig_biped"))
+    var rig_id: String = String(species_cfg.get("skeleton_type", species_cfg.get("rig_id", "rig_biped")))
     _ensure_rig_loaded(rig_id)
 
     # 3-stage scaling + Stage 1 cute oversized head proportion (x1.25)
@@ -72,7 +71,14 @@ func _apply_slots(species_cfg: Dictionary) -> void:
     var slots_root := _rig_instance.get_node_or_null("Slots")
     if slots_root == null:
         return
-    var active_slots: Array = species_cfg.get("attachments", [])
+    var raw_att = species_cfg.get("attachments", [])
+    var active_slots: Array = []
+    if typeof(raw_att) == TYPE_DICTIONARY:
+        var stage_list = raw_att.get("stage_%d" % stage, [])
+        if typeof(stage_list) == TYPE_ARRAY:
+            active_slots = stage_list
+    elif typeof(raw_att) == TYPE_ARRAY:
+        active_slots = raw_att
     for child in slots_root.get_children():
         if not (child is CanvasItem):
             continue
