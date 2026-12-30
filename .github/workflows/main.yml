@@ -32,13 +32,26 @@ jobs:
           version: 4.3.0
           use-dotnet: false
           include-templates: true
-      - name: Import Assets & Export Windows .exe
+      - name: Import, Smoke Test & Export Windows .exe
         run: |
+          set -o pipefail
           DIR=$( [ -f "project.godot" ] && echo "." || echo "odd_dragon_island" )
           cd "$DIR"
-          godot --headless --import --quit || true
+          godot --headless --import 2>&1 | tee /tmp/win_import.log || true
+          godot --headless --quit-after 2 2>&1 | tee /tmp/win_smoke.log || true
           mkdir -p build/windows
-          godot --headless --verbose --export-release "Windows Desktop" build/windows/OddDragonIsland.exe
+          godot --headless --verbose --export-release "Windows Desktop" build/windows/OddDragonIsland.exe 2>&1 | tee /tmp/win_export.log
+      - name: Publish Windows Diagnostic Summary
+        if: always()
+        run: |
+          echo "### Windows Smoke Test Log" >> $GITHUB_STEP_SUMMARY
+          echo '```' >> $GITHUB_STEP_SUMMARY
+          tail -n 35 /tmp/win_smoke.log 2>/dev/null || echo "No smoke log" >> $GITHUB_STEP_SUMMARY
+          echo '```' >> $GITHUB_STEP_SUMMARY
+          echo "### Windows Export Tail" >> $GITHUB_STEP_SUMMARY
+          echo '```' >> $GITHUB_STEP_SUMMARY
+          tail -n 25 /tmp/win_export.log 2>/dev/null || echo "No export log" >> $GITHUB_STEP_SUMMARY
+          echo '```' >> $GITHUB_STEP_SUMMARY
       - uses: actions/upload-artifact@v4
         with:
           name: OddDragonIsland-Windows-exe
@@ -56,11 +69,19 @@ jobs:
           include-templates: true
       - name: Import Assets & Export macOS .app zip
         run: |
+          set -o pipefail
           DIR=$( [ -f "project.godot" ] && echo "." || echo "odd_dragon_island" )
           cd "$DIR"
-          godot --headless --import --quit || true
+          godot --headless --import 2>&1 | tee /tmp/mac_import.log || true
           mkdir -p build/macos
-          godot --headless --verbose --export-release "macOS" build/macos/OddDragonIsland_macOS.zip
+          godot --headless --verbose --export-release "macOS" build/macos/OddDragonIsland_macOS.zip 2>&1 | tee /tmp/mac_export.log
+      - name: Publish macOS Diagnostic Summary
+        if: always()
+        run: |
+          echo "### macOS Export Tail" >> $GITHUB_STEP_SUMMARY
+          echo '```' >> $GITHUB_STEP_SUMMARY
+          tail -n 40 /tmp/mac_export.log 2>/dev/null || echo "No macOS log" >> $GITHUB_STEP_SUMMARY
+          echo '```' >> $GITHUB_STEP_SUMMARY
       - uses: actions/upload-artifact@v4
         with:
           name: OddDragonIsland-macOS-app
@@ -82,6 +103,7 @@ jobs:
           include-templates: true
       - name: Configure Android SDK, Keystore & Export .apk
         run: |
+          set -o pipefail
           DIR=$( [ -f "project.godot" ] && echo "." || echo "odd_dragon_island" )
           cd "$DIR"
           keytool -genkeypair -v -keystore /tmp/debug.keystore -storepass android -alias androiddebugkey -keypass android -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=Android Debug,O=Android,C=US" -deststoretype pkcs12
@@ -96,9 +118,16 @@ jobs:
           export/android/debug_keystore_user = "androiddebugkey"
           export/android/debug_keystore_pass = "android"
           EOCFG
-          godot --headless --import --quit || true
+          godot --headless --import 2>&1 | tee /tmp/android_import.log || true
           mkdir -p build/android
-          godot --headless --verbose --export-debug "Android" build/android/OddDragonIsland.apk
+          godot --headless --verbose --export-debug "Android" build/android/OddDragonIsland.apk 2>&1 | tee /tmp/android_export.log
+      - name: Publish Android Diagnostic Summary
+        if: always()
+        run: |
+          echo "### Android Export Tail" >> $GITHUB_STEP_SUMMARY
+          echo '```' >> $GITHUB_STEP_SUMMARY
+          tail -n 40 /tmp/android_export.log 2>/dev/null || echo "No Android log" >> $GITHUB_STEP_SUMMARY
+          echo '```' >> $GITHUB_STEP_SUMMARY
       - uses: actions/upload-artifact@v4
         with:
           name: OddDragonIsland-Android-apk
