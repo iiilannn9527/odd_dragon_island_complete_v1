@@ -1,0 +1,26 @@
+config_version=5
+
+[application]
+config/name="Odd Dragon Island"
+run/main_scene="res://apps/desktop_pet/PetMain.tscn"
+config/features=PackedStringArray("4.3", "GL Compatibility")
+
+[autoload]
+SaveManager="*res://core/systems/save_manager.gd"
+ClockGuard="*res://core/systems/clock_guard.gd"
+HatchService="*res://core/systems/hatch_service.gd"
+EconomyService="*res://core/systems/economy_service.gd"
+InteractionService="*res://core/systems/interaction_service.gd"
+TelemetryService="*res://core/systems/telemetry_service.gd"
+AudioManager="*res://core/systems/audio_manager.gd"
+FtueController="*res://core/systems/ftue_controller.gd"
+
+[display]
+window/size/viewport_width=420
+window/size/viewport_height=420
+window/size/transparent=true
+window/per_pixel_transparency/allowed=true
+
+[rendering]
+renderer/rendering_method="gl_compatibility"
+viewport/transparent_background=true

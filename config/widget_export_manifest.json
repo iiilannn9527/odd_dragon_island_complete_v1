@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "target_resolution": "256x256",
+  "fps": 6,
+  "max_kb_per_dragon": 300,
+  "ios_widget_memory_ceiling_mb": 20,
+  "exports": [
+    {
+      "id": "DRG_01",
+      "actions": [
+        "idle",
+        "sleep",
+        "pet"
+      ],
+      "include_shiny_baked": true
+    },
+    {
+      "id": "DRG_02",
+      "actions": [
+        "idle",
+        "sleep",
+        "pet"
+      ],
+      "include_shiny_baked": true
+    },
+    {
+      "id": "DRG_03",
+      "actions": [
+        "idle",
+        "sleep",
+        "pet"
+      ],
+      "include_shiny_baked": true
+    },
+    {
+      "id": "DRG_04",
+      "actions": [
+        "idle",
+        "sleep",
+        "pet"
+      ],
+      "include_shiny_baked": true
+    },
+    {
+      "id": "DRG_05",
+      "actions": [
+        "idle",
+        "sleep",
+        "pet"
+      ],
+      "include_shiny_baked": true
+    },
+    {
+      "id": "DRG_06",
+      "actions": [
+        "idle",
+        "sleep",
+        "pet"
+      ],
+      "include_shiny_baked": true
+    },
+    {
+      "id": "DRG_07",
+      "actions": [
+        "idle",
+        "sleep",
+        "pet"
+      ],
+      "include_shiny_baked": true
+    },
+    {
+      "id": "DRG_08",
+      "actions": [
+        "idle",
+        "sleep",
+        "pet"
+      ],
+      "include_shiny_baked": true
+    },
+    {
+      "id": "DRG_09",
+      "actions": [
+        "idle",
+        "sleep",
+        "pet"
+      ],
+      "include_shiny_baked": true
+    },
+    {
+      "id": "DRG_10",
+      "actions": [
+        "idle",
+        "sleep",
+        "pet"
+      ],
+      "include_shiny_baked": true
+    },
+    {
+      "id": "DRG_11",
+      "actions": [
+        "idle",
+        "sleep",
+        "pet"
+      ],
+      "include_shiny_baked": true
+    },
+    {
+      "id": "DRG_12",
+      "actions": [
+        "idle",
+        "sleep",
+        "pet"
+      ],
+      "include_shiny_baked": true
+    }
+  ]
+}

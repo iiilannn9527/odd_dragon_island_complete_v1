@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "treasure": {
+    "interval_sec": 14400,
+    "max_stack": 3,
+    "essence_pity_after_misses": 2,
+    "loot_table": [
+      {
+        "item_id": "berry",
+        "weight": 35,
+        "qty_min": 1,
+        "qty_max": 2,
+        "pity_guarantee": false
+      },
+      {
+        "item_id": "glimmer",
+        "weight": 30,
+        "qty_min": 40,
+        "qty_max": 80,
+        "pity_guarantee": false
+      },
+      {
+        "item_id": "random_essence",
+        "weight": 25,
+        "qty_min": 1,
+        "qty_max": 1,
+        "pity_guarantee": true
+      },
+      {
+        "item_id": "crystal",
+        "weight": 8,
+        "qty_min": 1,
+        "qty_max": 2,
+        "pity_guarantee": false
+      },
+      {
+        "item_id": "dish_or_acc_shard",
+        "weight": 2,
+        "qty_min": 1,
+        "qty_max": 1,
+        "pity_guarantee": false
+      }
+    ]
+  },
+  "pomodoro": {
+    "duration_sec": 1500,
+    "island_hatch_speedup_pct": 0.3,
+    "daily_cap": 4,
+    "per_session_reward": {
+      "glimmer": 40,
+      "berry": 1
+    },
+    "fourth_daily_bonus": {
+      "random_essence": 1
+    },
+    "milestones": [
+      {
+        "total_sessions": 5,
+        "reward": {
+          "select_essence": 1
+        },
+        "label": "累计专注 125 分钟"
+      },
+      {
+        "total_sessions": 12,
+        "reward": {
+          "crystal": 5
+        },
+        "label": "累计专注 5 小时"
+      },
+      {
+        "total_sessions": 28,
+        "reward": {
+          "cosmetic_id": "desk_glow_charm"
+        },
+        "label": "一周满勤专属微光挂件"
+      }
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "updated_utc": 1767000000,
+  "active_dragon_id": "DRG_01",
+  "rig_id": "rig_biped",
+  "is_shiny": false,
+  "stage": 1,
+  "mood": "happy",
+  "hatch_ready_utc": 1767003600,
+  "relic_count": 1,
+  "frame_prefix": "drg_01_s1_def"
+}

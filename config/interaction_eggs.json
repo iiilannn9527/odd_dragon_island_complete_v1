@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "dual_dragon_egg": {
+    "check_interval_sec": 600,
+    "trigger_prob": 0.15,
+    "pair_cooldown_sec": 7200,
+    "daily_cap": 6,
+    "reward_glimmer": 15,
+    "pair_ids": [
+      {
+        "pair": [
+          "DRG_01",
+          "DRG_02"
+        ],
+        "line": "苔芽龙蹭了蹭琥珀松龙的树脂角，叶子更绿了！"
+      },
+      {
+        "pair": [
+          "DRG_03",
+          "DRG_08"
+        ],
+        "line": "晨露企龙和潮汐鳗龙一起吹起了彩虹水泡。"
+      },
+      {
+        "pair": [
+          "DRG_04",
+          "DRG_10"
+        ],
+        "line": "云棉羊龙和蒲公英翼龙在微风里互相分享软绵绵的绒毛。"
+      },
+      {
+        "pair": [
+          "DRG_05",
+          "DRG_06"
+        ],
+        "line": "琉璃龟龙的背甲折射出赤晶狐龙的暖红晶光。"
+      },
+      {
+        "pair": [
+          "DRG_07",
+          "DRG_11"
+        ],
+        "line": "青藤蛇龙追着雨燕风龙带起的旋风打了个转。"
+      },
+      {
+        "pair": [
+          "DRG_09",
+          "DRG_12"
+        ],
+        "line": "星砂虺龙点亮了岩晶蝠龙翅膀上的矿石纹路。"
+      }
+    ]
+  },
+  "desktop_bubble_rules": {
+    "pomodoro_active_popup_cap": 0,
+    "pomodoro_active_sfx_enabled": false,
+    "idle_min_sec": 2700,
+    "idle_max_sec": 3600,
+    "ttl_sec": 4,
+    "busy_silence_enabled": true,
+    "busy_input_window_sec": 600
+  }
+}

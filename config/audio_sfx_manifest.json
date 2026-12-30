@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "target_loudness_lufs": -16.0,
+  "desktop_pet_independent_mute": true,
+  "sfx": [
+    {
+      "id": "sfx_hatch_pop",
+      "duration_sec": [
+        1.2,
+        1.5
+      ],
+      "cue": "hatch_complete",
+      "desc": "温润瓷器轻磕 + 清脆蛋壳裂开 + 轻盈风铃收尾"
+    },
+    {
+      "id": "sfx_pet_purr",
+      "duration_sec": [
+        0.4,
+        0.6
+      ],
+      "cue": "pet_frame_8",
+      "desc": "软糯布偶轻按/极轻咕噜声 + 微弱气音上扬"
+    },
+    {
+      "id": "sfx_eat_munch",
+      "duration_sec": [
+        0.8,
+        1.0
+      ],
+      "cue": "eat_chew",
+      "desc": "酥脆饼干轻咔嚓 2 声 + 满足小叹气"
+    },
+    {
+      "id": "sfx_pomodoro_chime",
+      "duration_sec": [
+        1.0,
+        1.2
+      ],
+      "cue": "pomodoro_done",
+      "desc": "柔和木琴/颂钵双音轻铃（非闹钟尖鸣）"
+    },
+    {
+      "id": "sfx_evolve_spark",
+      "duration_sec": [
+        1.6,
+        1.8
+      ],
+      "cue": "evolve_frame_25",
+      "desc": "竖琴上行琶音 + 柔化闪烁音效"
+    }
+  ]
+}

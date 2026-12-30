@@ -1,0 +1,72 @@
+{
+  "schema_version": 1,
+  "currency_soft_caps": {
+    "glimmer": 10000,
+    "berry": 999,
+    "crystal": 500
+  },
+  "growth_exp_thresholds": {
+    "stage_1_to_2_berries": 5,
+    "stage_1_to_2_exp": 100,
+    "stage_2_to_3_berries": 15,
+    "stage_2_to_3_exp": 300,
+    "max_stage_berry_to_glimmer": 25
+  },
+  "anti_stall_rules": {
+    "pet_glimmer_fallback": 15,
+    "pet_glimmer_daily_cap": 2,
+    "min_summon_glimmer_cost": 30,
+    "cook_glimmer_cost": 50,
+    "pity_crystal_threshold": 20,
+    "duplicate_crystal_refund": {
+      "common": 2,
+      "rare": 5,
+      "epic": 10
+    }
+  },
+  "daily_rewards": [
+    {
+      "day_index": 1,
+      "glimmer": 180,
+      "berries": 8,
+      "essences": 4,
+      "note": "新手引导保底，D1 必达 1 只成体"
+    },
+    {
+      "day_index": 2,
+      "glimmer": 240,
+      "berries": 7,
+      "essences": 3
+    },
+    {
+      "day_index": 3,
+      "glimmer": 300,
+      "berries": 8,
+      "essences": 3
+    },
+    {
+      "day_index": 4,
+      "glimmer": 360,
+      "berries": 8,
+      "essences": 3
+    },
+    {
+      "day_index": 5,
+      "glimmer": 390,
+      "berries": 9,
+      "essences": 3
+    },
+    {
+      "day_index": 6,
+      "glimmer": 420,
+      "berries": 9,
+      "essences": 3
+    },
+    {
+      "day_index": 7,
+      "glimmer": 450,
+      "berries": 10,
+      "essences": 3
+    }
+  ]
+}

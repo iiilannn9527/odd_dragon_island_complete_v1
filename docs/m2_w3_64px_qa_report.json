@@ -1,0 +1,16 @@
+{
+  "milestone": "M2_W3_D1",
+  "total_stages": 36,
+  "passed_stages": 36,
+  "pass_rate_pct": 100.0,
+  "remediated_asset": {
+    "species_id": "DRG_04",
+    "stage": 1,
+    "before_contrast_std": 21.36,
+    "after_contrast_std": 25.43,
+    "after_edge_clarity": 32.75,
+    "threshold_min": 22.0,
+    "art_director_target": 23.0,
+    "status": "PASS"
+  }
+}

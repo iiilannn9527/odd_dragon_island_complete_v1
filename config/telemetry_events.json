@@ -1,0 +1,99 @@
+{
+  "schema_version": 1,
+  "privacy_policy": {
+    "collect_pii": false,
+    "id_type": "random_local_session_uuid",
+    "max_payload_bytes": 4096,
+    "drop_silently_on_network_error": true
+  },
+  "ftue_steps": [
+    {
+      "step_id": "ftue_01_hatch_30s",
+      "target_sec": 30,
+      "desc": "轻拍引导蛋 3 次，30 秒破壳获得 DRG_01 苔芽龙"
+    },
+    {
+      "step_id": "ftue_02_feed_adult",
+      "target_sec": 105,
+      "desc": "一键收集 5 颗浆果并喂食，直接升阶成体"
+    },
+    {
+      "step_id": "ftue_03_first_summon",
+      "target_sec": 180,
+      "desc": "使用赠送的 2 枚互补精华完成首次召唤并入槽"
+    },
+    {
+      "step_id": "ftue_04_pet_mode",
+      "target_sec": 270,
+      "desc": "一键切入透明置顶桌宠，摸头并体验番茄钟"
+    },
+    {
+      "step_id": "ftue_05_forage_hook",
+      "target_sec": 300,
+      "desc": "激活 4h 远行寻宝倒计时与明日精华徽章"
+    }
+  ],
+  "events": [
+    {
+      "name": "ftue_step",
+      "params": [
+        "step_id",
+        "elapsed_sec"
+      ]
+    },
+    {
+      "name": "session_start",
+      "params": [
+        "mode",
+        "day_n"
+      ]
+    },
+    {
+      "name": "session_end",
+      "params": [
+        "mode",
+        "duration_sec",
+        "day_n"
+      ]
+    },
+    {
+      "name": "egg_action",
+      "params": [
+        "species_id",
+        "warm_pct_used",
+        "hatch_sec"
+      ]
+    },
+    {
+      "name": "summon_commit",
+      "params": [
+        "essence_pair",
+        "is_dup",
+        "pity_count",
+        "pity_hit"
+      ]
+    },
+    {
+      "name": "pomodoro_event",
+      "params": [
+        "status",
+        "daily_index",
+        "duration_sec"
+      ]
+    },
+    {
+      "name": "pet_bubble_action",
+      "params": [
+        "action",
+        "is_focus"
+      ]
+    },
+    {
+      "name": "treasure_claim",
+      "params": [
+        "stack_count",
+        "loot_items"
+      ]
+    }
+  ]
+}

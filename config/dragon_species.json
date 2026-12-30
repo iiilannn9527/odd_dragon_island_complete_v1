@@ -1,0 +1,469 @@
+{
+  "schema_version": 1,
+  "essences": [
+    "forest",
+    "water",
+    "light",
+    "rock",
+    "wind"
+  ],
+  "pity_guarantee_pulls": 20,
+  "species": [
+    {
+      "id": "DRG_01",
+      "name": "苔芽龙",
+      "prototype": "苔藓+多肉幼苗",
+      "skeleton_type": "rig_biped",
+      "eco": "forest",
+      "rarity": "common",
+      "palette_id": "pal_drg01_default",
+      "shiny_palette_id": "pal_drg01_shiny",
+      "stage_scale": {
+        "stage_1": 0.65,
+        "stage_2": 1.0,
+        "stage_3": 1.15
+      },
+      "attachments": {
+        "stage_1": [
+          "slot_head_horn"
+        ],
+        "stage_2": [
+          "slot_head_horn",
+          "slot_acc_neck",
+          "slot_back_spine"
+        ],
+        "stage_3": [
+          "slot_head_horn",
+          "slot_acc_neck",
+          "slot_back_spine",
+          "slot_back_wing"
+        ]
+      },
+      "recipe": [
+        "forest",
+        "forest"
+      ],
+      "pity_crystal_id": "crys_DRG_01",
+      "hatch_sec": 1800,
+      "widget_fallback_dir": "res://mobile_export/DRG_01/",
+      "visual_qa_contrast_ok": true
+    },
+    {
+      "id": "DRG_02",
+      "name": "琥珀松龙",
+      "prototype": "松果+琥珀树脂",
+      "skeleton_type": "rig_biped",
+      "eco": "forest_rock",
+      "rarity": "rare",
+      "palette_id": "pal_drg02_default",
+      "shiny_palette_id": "pal_drg02_shiny",
+      "stage_scale": {
+        "stage_1": 0.65,
+        "stage_2": 1.0,
+        "stage_3": 1.15
+      },
+      "attachments": {
+        "stage_1": [
+          "slot_body_pattern"
+        ],
+        "stage_2": [
+          "slot_body_pattern",
+          "slot_back_spine",
+          "slot_tail_tip"
+        ],
+        "stage_3": [
+          "slot_body_pattern",
+          "slot_back_spine",
+          "slot_tail_tip",
+          "slot_acc_neck"
+        ]
+      },
+      "recipe": [
+        "forest",
+        "rock"
+      ],
+      "pity_crystal_id": "crys_DRG_02",
+      "hatch_sec": 14400,
+      "widget_fallback_dir": "res://mobile_export/DRG_02/",
+      "visual_qa_contrast_ok": true
+    },
+    {
+      "id": "DRG_03",
+      "name": "晨露企龙",
+      "prototype": "企鹅+晨露",
+      "skeleton_type": "rig_biped",
+      "eco": "water_light",
+      "rarity": "common",
+      "palette_id": "pal_drg03_default",
+      "shiny_palette_id": "pal_drg03_shiny",
+      "stage_scale": {
+        "stage_1": 0.65,
+        "stage_2": 1.0,
+        "stage_3": 1.15
+      },
+      "attachments": {
+        "stage_1": [
+          "slot_head_horn"
+        ],
+        "stage_2": [
+          "slot_head_horn",
+          "slot_acc_neck"
+        ],
+        "stage_3": [
+          "slot_head_horn",
+          "slot_acc_neck",
+          "slot_tail_tip"
+        ]
+      },
+      "recipe": [
+        "water",
+        "light"
+      ],
+      "pity_crystal_id": "crys_DRG_03",
+      "hatch_sec": 3600,
+      "widget_fallback_dir": "res://mobile_export/DRG_03/",
+      "visual_qa_contrast_ok": true
+    },
+    {
+      "id": "DRG_04",
+      "name": "云棉羊龙",
+      "prototype": "云朵+绵羊",
+      "skeleton_type": "rig_quad",
+      "eco": "wind",
+      "rarity": "common",
+      "palette_id": "pal_drg04_default",
+      "shiny_palette_id": "pal_drg04_shiny",
+      "stage_scale": {
+        "stage_1": 0.65,
+        "stage_2": 1.0,
+        "stage_3": 1.15
+      },
+      "attachments": {
+        "stage_1": [
+          "slot_head_ear"
+        ],
+        "stage_2": [
+          "slot_head_ear",
+          "slot_acc_neck"
+        ],
+        "stage_3": [
+          "slot_head_ear",
+          "slot_acc_neck",
+          "slot_head_horn",
+          "slot_back_wing"
+        ]
+      },
+      "recipe": [
+        "wind",
+        "wind"
+      ],
+      "pity_crystal_id": "crys_DRG_04",
+      "hatch_sec": 3600,
+      "widget_fallback_dir": "res://mobile_export/DRG_04/",
+      "visual_qa_contrast_ok": true
+    },
+    {
+      "id": "DRG_05",
+      "name": "琉璃龟龙",
+      "prototype": "海龟+贝壳",
+      "skeleton_type": "rig_quad",
+      "eco": "water_rock",
+      "rarity": "rare",
+      "palette_id": "pal_drg05_default",
+      "shiny_palette_id": "pal_drg05_shiny",
+      "stage_scale": {
+        "stage_1": 0.65,
+        "stage_2": 1.0,
+        "stage_3": 1.15
+      },
+      "attachments": {
+        "stage_1": [
+          "slot_back_spine"
+        ],
+        "stage_2": [
+          "slot_back_spine",
+          "slot_head_horn"
+        ],
+        "stage_3": [
+          "slot_back_spine",
+          "slot_head_horn",
+          "slot_back_wing"
+        ]
+      },
+      "recipe": [
+        "water",
+        "rock"
+      ],
+      "pity_crystal_id": "crys_DRG_05",
+      "hatch_sec": 18000,
+      "widget_fallback_dir": "res://mobile_export/DRG_05/",
+      "visual_qa_contrast_ok": true
+    },
+    {
+      "id": "DRG_06",
+      "name": "赤晶狐龙",
+      "prototype": "赤狐+红水晶",
+      "skeleton_type": "rig_quad",
+      "eco": "rock_light",
+      "rarity": "epic",
+      "palette_id": "pal_drg06_default",
+      "shiny_palette_id": "pal_drg06_shiny",
+      "stage_scale": {
+        "stage_1": 0.65,
+        "stage_2": 1.0,
+        "stage_3": 1.15
+      },
+      "attachments": {
+        "stage_1": [
+          "slot_head_ear",
+          "slot_tail_tip"
+        ],
+        "stage_2": [
+          "slot_head_ear",
+          "slot_tail_tip",
+          "slot_back_spine"
+        ],
+        "stage_3": [
+          "slot_head_ear",
+          "slot_tail_tip",
+          "slot_back_spine",
+          "slot_head_horn"
+        ]
+      },
+      "recipe": [
+        "rock",
+        "light"
+      ],
+      "pity_crystal_id": "crys_DRG_06",
+      "hatch_sec": 43200,
+      "widget_fallback_dir": "res://mobile_export/DRG_06/",
+      "visual_qa_contrast_ok": true
+    },
+    {
+      "id": "DRG_07",
+      "name": "青藤蛇龙",
+      "prototype": "常春藤+竹节",
+      "skeleton_type": "rig_serpent",
+      "eco": "forest_wind",
+      "rarity": "common",
+      "palette_id": "pal_drg07_default",
+      "shiny_palette_id": "pal_drg07_shiny",
+      "stage_scale": {
+        "stage_1": 0.65,
+        "stage_2": 1.0,
+        "stage_3": 1.15
+      },
+      "attachments": {
+        "stage_1": [
+          "slot_tail_tip"
+        ],
+        "stage_2": [
+          "slot_tail_tip",
+          "slot_back_spine"
+        ],
+        "stage_3": [
+          "slot_tail_tip",
+          "slot_back_spine",
+          "slot_acc_neck"
+        ]
+      },
+      "recipe": [
+        "forest",
+        "wind"
+      ],
+      "pity_crystal_id": "crys_DRG_07",
+      "hatch_sec": 5400,
+      "widget_fallback_dir": "res://mobile_export/DRG_07/",
+      "visual_qa_contrast_ok": true
+    },
+    {
+      "id": "DRG_08",
+      "name": "潮汐鳗龙",
+      "prototype": "玻璃鳗+灯塔水母",
+      "skeleton_type": "rig_serpent",
+      "eco": "water",
+      "rarity": "rare",
+      "palette_id": "pal_drg08_default",
+      "shiny_palette_id": "pal_drg08_shiny",
+      "stage_scale": {
+        "stage_1": 0.65,
+        "stage_2": 1.0,
+        "stage_3": 1.15
+      },
+      "attachments": {
+        "stage_1": [
+          "slot_head_ear"
+        ],
+        "stage_2": [
+          "slot_head_ear",
+          "slot_back_spine"
+        ],
+        "stage_3": [
+          "slot_head_ear",
+          "slot_back_spine",
+          "slot_tail_tip"
+        ]
+      },
+      "recipe": [
+        "water",
+        "water"
+      ],
+      "pity_crystal_id": "crys_DRG_08",
+      "hatch_sec": 21600,
+      "widget_fallback_dir": "res://mobile_export/DRG_08/",
+      "visual_qa_contrast_ok": true
+    },
+    {
+      "id": "DRG_09",
+      "name": "星砂虺龙",
+      "prototype": "角蝰+星砂沙漏",
+      "skeleton_type": "rig_serpent",
+      "eco": "light_wind",
+      "rarity": "epic",
+      "palette_id": "pal_drg09_default",
+      "shiny_palette_id": "pal_drg09_shiny",
+      "stage_scale": {
+        "stage_1": 0.65,
+        "stage_2": 1.0,
+        "stage_3": 1.15
+      },
+      "attachments": {
+        "stage_1": [
+          "slot_body_pattern"
+        ],
+        "stage_2": [
+          "slot_body_pattern",
+          "slot_tail_tip"
+        ],
+        "stage_3": [
+          "slot_body_pattern",
+          "slot_tail_tip",
+          "slot_head_horn",
+          "slot_back_wing"
+        ]
+      },
+      "recipe": [
+        "light",
+        "wind"
+      ],
+      "pity_crystal_id": "crys_DRG_09",
+      "hatch_sec": 43200,
+      "widget_fallback_dir": "res://mobile_export/DRG_09/",
+      "visual_qa_contrast_ok": true
+    },
+    {
+      "id": "DRG_10",
+      "name": "蒲公英翼龙",
+      "prototype": "蒲公英+山雀",
+      "skeleton_type": "rig_wyvern",
+      "eco": "forest_light",
+      "rarity": "common",
+      "palette_id": "pal_drg10_default",
+      "shiny_palette_id": "pal_drg10_shiny",
+      "stage_scale": {
+        "stage_1": 0.65,
+        "stage_2": 1.0,
+        "stage_3": 1.15
+      },
+      "attachments": {
+        "stage_1": [
+          "slot_back_wing"
+        ],
+        "stage_2": [
+          "slot_back_wing",
+          "slot_head_horn"
+        ],
+        "stage_3": [
+          "slot_back_wing",
+          "slot_head_horn",
+          "slot_tail_tip"
+        ]
+      },
+      "recipe": [
+        "forest",
+        "light"
+      ],
+      "pity_crystal_id": "crys_DRG_10",
+      "hatch_sec": 7200,
+      "widget_fallback_dir": "res://mobile_export/DRG_10/",
+      "visual_qa_contrast_ok": true
+    },
+    {
+      "id": "DRG_11",
+      "name": "雨燕风龙",
+      "prototype": "雨燕+纸鸢",
+      "skeleton_type": "rig_wyvern",
+      "eco": "water_wind",
+      "rarity": "rare",
+      "palette_id": "pal_drg11_default",
+      "shiny_palette_id": "pal_drg11_shiny",
+      "stage_scale": {
+        "stage_1": 0.65,
+        "stage_2": 1.0,
+        "stage_3": 1.15
+      },
+      "attachments": {
+        "stage_1": [
+          "slot_back_wing"
+        ],
+        "stage_2": [
+          "slot_back_wing",
+          "slot_tail_tip"
+        ],
+        "stage_3": [
+          "slot_back_wing",
+          "slot_tail_tip",
+          "slot_body_pattern"
+        ]
+      },
+      "recipe": [
+        "water",
+        "wind"
+      ],
+      "pity_crystal_id": "crys_DRG_11",
+      "hatch_sec": 18000,
+      "widget_fallback_dir": "res://mobile_export/DRG_11/",
+      "visual_qa_contrast_ok": true
+    },
+    {
+      "id": "DRG_12",
+      "name": "岩晶蝠龙",
+      "prototype": "萤火虫+矿洞晶蝠",
+      "skeleton_type": "rig_wyvern",
+      "eco": "rock",
+      "rarity": "epic",
+      "palette_id": "pal_drg12_default",
+      "shiny_palette_id": "pal_drg12_shiny",
+      "stage_scale": {
+        "stage_1": 0.65,
+        "stage_2": 1.0,
+        "stage_3": 1.15
+      },
+      "attachments": {
+        "stage_1": [
+          "slot_head_ear",
+          "slot_back_wing"
+        ],
+        "stage_2": [
+          "slot_head_ear",
+          "slot_back_wing",
+          "slot_body_pattern"
+        ],
+        "stage_3": [
+          "slot_head_ear",
+          "slot_back_wing",
+          "slot_body_pattern",
+          "slot_head_horn"
+        ]
+      },
+      "recipe": [
+        "rock",
+        "rock"
+      ],
+      "pity_crystal_id": "crys_DRG_12",
+      "hatch_sec": 43200,
+      "widget_fallback_dir": "res://mobile_export/DRG_12/",
+      "visual_qa_contrast_ok": true
+    }
+  ]
+}

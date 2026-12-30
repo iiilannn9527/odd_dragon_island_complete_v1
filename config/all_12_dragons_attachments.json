@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "allowed_slots": [
+    "slot_body_main",
+    "slot_body_belly",
+    "slot_body_pattern",
+    "slot_head_horn",
+    "slot_head_ear",
+    "slot_back_spine",
+    "slot_back_wing",
+    "slot_tail_tip",
+    "slot_acc_neck"
+  ],
+  "dragons": {
+    "DRG_01": {
+      "rig": "rig_biped",
+      "stage_1": {
+        "slot_head_horn": "sprout_tiny"
+      },
+      "stage_2": {
+        "slot_head_horn": "sprout_bud",
+        "slot_acc_neck": "moss_cape",
+        "slot_back_spine": "flower_buds"
+      },
+      "stage_3": {
+        "slot_head_horn": "lily_crown",
+        "slot_acc_neck": "moss_cape_bloom",
+        "slot_back_wing": "leaf_spore_ring"
+      }
+    },
+    "DRG_02": {
+      "rig": "rig_biped",
+      "stage_1": {
+        "slot_body_pattern": "pinecone_scales"
+      },
+      "stage_2": {
+        "slot_body_pattern": "pinecone_scales",
+        "slot_back_spine": "amber_spikes",
+        "slot_tail_tip": "pine_needles"
+      },
+      "stage_3": {
+        "slot_body_pattern": "pinecone_scales",
+        "slot_back_spine": "golden_rings_halo",
+        "slot_acc_neck": "amber_core"
+      }
+    },
+    "DRG_03": {
+      "rig": "rig_biped",
+      "stage_1": {
+        "slot_head_horn": "morning_dew_drop"
+      },
+      "stage_2": {
+        "slot_head_horn": "dew_double",
+        "slot_acc_neck": "rainbow_collar",
+        "slot_body_pattern": "ice_plume"
+      },
+      "stage_3": {
+        "slot_head_horn": "crystal_dew_crown",
+        "slot_acc_neck": "rainbow_collar",
+        "slot_tail_tip": "prism_light_tail"
+      }
+    },
+    "DRG_04": {
+      "rig": "rig_quad",
+      "stage_1": {
+        "slot_head_ear": "sky_tip_ears"
+      },
+      "stage_2": {
+        "slot_head_ear": "sky_tip_ears",
+        "slot_acc_neck": "cloud_mane",
+        "slot_back_spine": "wind_puffs"
+      },
+      "stage_3": {
+        "slot_head_horn": "gold_sheep_horns",
+        "slot_acc_neck": "cloud_mane",
+        "slot_back_wing": "sunlit_cloud_ribbon"
+      }
+    },
+    "DRG_05": {
+      "rig": "rig_quad",
+      "stage_1": {
+        "slot_back_spine": "translucent_shell"
+      },
+      "stage_2": {
+        "slot_back_spine": "layered_glass_shell",
+        "slot_head_horn": "coral_twigs"
+      },
+      "stage_3": {
+        "slot_back_spine": "star_sea_prism_shell",
+        "slot_head_horn": "coral_crown",
+        "slot_back_wing": "water_halo"
+      }
+    },
+    "DRG_06": {
+      "rig": "rig_quad",
+      "stage_1": {
+        "slot_head_ear": "fluffy_fox_ears",
+        "slot_tail_tip": "ruby_dot_tail"
+      },
+      "stage_2": {
+        "slot_head_ear": "fluffy_fox_ears",
+        "slot_back_spine": "ruby_crystal_cluster",
+        "slot_tail_tip": "glow_fox_tail"
+      },
+      "stage_3": {
+        "slot_head_horn": "floating_crystal_crown",
+        "slot_back_spine": "ruby_crystal_cluster",
+        "slot_tail_tip": "triple_prism_tail"
+      }
+    },
+    "DRG_07": {
+      "rig": "rig_serpent",
+      "stage_1": {
+        "slot_tail_tip": "tender_leaf_tip"
+      },
+      "stage_2": {
+        "slot_body_pattern": "bamboo_nodes",
+        "slot_back_spine": "ivy_leaves",
+        "slot_tail_tip": "leaf_fan"
+      },
+      "stage_3": {
+        "slot_body_pattern": "bamboo_nodes",
+        "slot_acc_neck": "ivy_flower_garland",
+        "slot_back_wing": "wind_leaf_trails"
+      }
+    },
+    "DRG_08": {
+      "rig": "rig_serpent",
+      "stage_1": {
+        "slot_head_ear": "translucent_fins"
+      },
+      "stage_2": {
+        "slot_head_ear": "translucent_fins",
+        "slot_back_spine": "jellyfish_frill"
+      },
+      "stage_3": {
+        "slot_head_ear": "starlight_tentacles",
+        "slot_back_spine": "jellyfish_frill",
+        "slot_body_pattern": "tidal_glow_lines"
+      }
+    },
+    "DRG_09": {
+      "rig": "rig_serpent",
+      "stage_1": {
+        "slot_body_pattern": "warm_gold_specks"
+      },
+      "stage_2": {
+        "slot_body_pattern": "stardust_rings",
+        "slot_tail_tip": "hourglass_gold_tail"
+      },
+      "stage_3": {
+        "slot_head_horn": "solar_corona_crest",
+        "slot_tail_tip": "galaxy_sand_trail",
+        "slot_back_wing": "stardust_orbit"
+      }
+    },
+    "DRG_10": {
+      "rig": "rig_wyvern",
+      "stage_1": {
+        "slot_back_wing": "stubby_puff_wings"
+      },
+      "stage_2": {
+        "slot_back_wing": "dandelion_seed_wings",
+        "slot_head_horn": "seed_crown"
+      },
+      "stage_3": {
+        "slot_back_wing": "golden_feather_wings",
+        "slot_head_horn": "dandelion_halo",
+        "slot_tail_tip": "luminous_seed_tuft"
+      }
+    },
+    "DRG_11": {
+      "rig": "rig_wyvern",
+      "stage_1": {
+        "slot_back_wing": "swift_mini_wings"
+      },
+      "stage_2": {
+        "slot_back_wing": "rain_pattern_wings",
+        "slot_tail_tip": "forked_swallow_tail"
+      },
+      "stage_3": {
+        "slot_back_wing": "lightning_cloud_wings",
+        "slot_tail_tip": "rainbow_rain_stream",
+        "slot_body_pattern": "kite_ribbon"
+      }
+    },
+    "DRG_12": {
+      "rig": "rig_wyvern",
+      "stage_1": {
+        "slot_head_ear": "round_stone_ears",
+        "slot_back_wing": "slate_bat_wings"
+      },
+      "stage_2": {
+        "slot_head_ear": "round_stone_ears",
+        "slot_back_wing": "glow_ore_vein_wings",
+        "slot_body_pattern": "firefly_spots"
+      },
+      "stage_3": {
+        "slot_head_horn": "floating_prism_horns",
+        "slot_back_wing": "prism_wing_wheel",
+        "slot_tail_tip": "cold_stardust_tail"
+      }
+    }
+  }
+}

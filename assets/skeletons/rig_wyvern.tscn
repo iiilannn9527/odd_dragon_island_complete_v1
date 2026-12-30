@@ -1,0 +1,202 @@
+[gd_scene load_steps=8 format=3 uid="uid://rig_wyvern_mother_v1"]
+
+[sub_resource type="Animation" id="Animation_idle"]
+resource_name = "idle"
+length = 1.6
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Skeleton2D/RootBone:position")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.8, 1.6),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(0, -14), Vector2(0, -28), Vector2(0, -14)]
+}
+
+[sub_resource type="Animation" id="Animation_move"]
+resource_name = "move"
+length = 0.8
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Skeleton2D/RootBone/BodyBone/WingL_Upper:rotation")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.4, 0.8),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [-0.45, 0.35, -0.45]
+}
+
+[sub_resource type="Animation" id="Animation_sleep"]
+resource_name = "sleep"
+length = 2.4
+loop_mode = 1
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Skeleton2D/RootBone:position")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1.2, 2.4),
+"transitions": PackedFloat32Array(1, 1, 1),
+"update": 0,
+"values": [Vector2(0, -6), Vector2(0, -12), Vector2(0, -6)]
+}
+
+[sub_resource type="Animation" id="Animation_pet"]
+resource_name = "pet"
+length = 0.9
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Skeleton2D/RootBone/BodyBone:scale")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.27, 0.55, 0.9),
+"transitions": PackedFloat32Array(1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(1.14, 0.86), Vector2(0.95, 1.07), Vector2(1, 1)]
+}
+
+[sub_resource type="Animation" id="Animation_eat"]
+resource_name = "eat"
+length = 1.2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Skeleton2D/RootBone/BodyBone/HeadBone:rotation")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.3, 0.6, 0.9, 1.2),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [0.0, 0.16, -0.05, 0.15, 0.0]
+}
+
+[sub_resource type="Animation" id="Animation_evolve"]
+resource_name = "evolve"
+length = 1.8
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Skeleton2D/RootBone:scale")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.8, 1.0, 1.4, 1.8),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(1, 1), Vector2(0.86, 1.12), Vector2(1.26, 1.26), Vector2(0.96, 1.04), Vector2(1, 1)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_wyvern"]
+_data = {
+"eat": SubResource("Animation_eat"),
+"evolve": SubResource("Animation_evolve"),
+"idle": SubResource("Animation_idle"),
+"move": SubResource("Animation_move"),
+"pet": SubResource("Animation_pet"),
+"sleep": SubResource("Animation_sleep")
+}
+
+[node name="RigWyvern" type="Node2D"]
+
+[node name="Skeleton2D" type="Skeleton2D" parent="."]
+
+[node name="RootBone" type="Bone2D" parent="Skeleton2D"]
+position = Vector2(0, -18)
+rest = Transform2D(1, 0, 0, 1, 0, -18)
+
+[node name="BodyBone" type="Bone2D" parent="Skeleton2D/RootBone"]
+position = Vector2(0, -48)
+rest = Transform2D(1, 0, 0, 1, 0, -48)
+
+[node name="HeadBone" type="Bone2D" parent="Skeleton2D/RootBone/BodyBone"]
+position = Vector2(24, -46)
+rest = Transform2D(1, 0, 0, 1, 24, -46)
+
+[node name="WingL_Upper" type="Bone2D" parent="Skeleton2D/RootBone/BodyBone"]
+position = Vector2(-28, -22)
+rest = Transform2D(1, 0, 0, 1, -28, -22)
+
+[node name="WingL_Tip" type="Bone2D" parent="Skeleton2D/RootBone/BodyBone/WingL_Upper"]
+position = Vector2(-56, -24)
+rest = Transform2D(1, 0, 0, 1, -56, -24)
+
+[node name="WingR_Upper" type="Bone2D" parent="Skeleton2D/RootBone/BodyBone"]
+position = Vector2(28, -22)
+rest = Transform2D(1, 0, 0, 1, 28, -22)
+
+[node name="WingR_Tip" type="Bone2D" parent="Skeleton2D/RootBone/BodyBone/WingR_Upper"]
+position = Vector2(56, -24)
+rest = Transform2D(1, 0, 0, 1, 56, -24)
+
+[node name="TailBase" type="Bone2D" parent="Skeleton2D/RootBone/BodyBone"]
+position = Vector2(-24, 24)
+rest = Transform2D(1, 0, 0, 1, -24, 24)
+
+[node name="TailTip" type="Bone2D" parent="Skeleton2D/RootBone/BodyBone/TailBase"]
+position = Vector2(-34, 18)
+rest = Transform2D(1, 0, 0, 1, -34, 18)
+
+[node name="Slots" type="Node2D" parent="."]
+
+[node name="slot_back_wing_left" type="Sprite2D" parent="Slots"]
+z_index = -2
+
+[node name="slot_back_wing_right" type="Sprite2D" parent="Slots"]
+z_index = -2
+
+[node name="slot_tail_tip" type="Sprite2D" parent="Slots"]
+z_index = -1
+
+[node name="slot_body_main" type="Sprite2D" parent="Slots"]
+z_index = 0
+
+[node name="slot_body_belly" type="Sprite2D" parent="Slots"]
+z_index = 1
+
+[node name="slot_body_pattern" type="Sprite2D" parent="Slots"]
+z_index = 2
+
+[node name="slot_eye_left" type="Sprite2D" parent="Slots"]
+z_index = 4
+
+[node name="slot_eye_right" type="Sprite2D" parent="Slots"]
+z_index = 4
+
+[node name="slot_mouth" type="Sprite2D" parent="Slots"]
+z_index = 4
+
+[node name="slot_blush" type="Sprite2D" parent="Slots"]
+z_index = 4
+
+[node name="slot_head_horn" type="Sprite2D" parent="Slots"]
+z_index = 6
+
+[node name="FxAnchors" type="Node2D" parent="."]
+
+[node name="fx_head_top" type="Marker2D" parent="FxAnchors"]
+position = Vector2(24, -156)
+
+[node name="fx_mouth" type="Marker2D" parent="FxAnchors"]
+position = Vector2(46, -104)
+
+[node name="fx_center" type="Marker2D" parent="FxAnchors"]
+position = Vector2(0, -68)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
+libraries = {
+"": SubResource("AnimationLibrary_wyvern")
+}
+autoplay = "idle"

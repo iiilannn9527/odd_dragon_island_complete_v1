@@ -1,0 +1,90 @@
+{
+  "milestone": "M2_W4_WIDGET_QA",
+  "all_pass": true,
+  "dragons": [
+    {
+      "dragon_id": "DRG_01",
+      "frames": 22,
+      "bundle_kb": 181.6,
+      "cap_kb": 300.0,
+      "pass": true
+    },
+    {
+      "dragon_id": "DRG_02",
+      "frames": 22,
+      "bundle_kb": 194.3,
+      "cap_kb": 300.0,
+      "pass": true
+    },
+    {
+      "dragon_id": "DRG_03",
+      "frames": 22,
+      "bundle_kb": 167.8,
+      "cap_kb": 300.0,
+      "pass": true
+    },
+    {
+      "dragon_id": "DRG_04",
+      "frames": 22,
+      "bundle_kb": 176.0,
+      "cap_kb": 300.0,
+      "pass": true
+    },
+    {
+      "dragon_id": "DRG_05",
+      "frames": 22,
+      "bundle_kb": 141.4,
+      "cap_kb": 300.0,
+      "pass": true
+    },
+    {
+      "dragon_id": "DRG_06",
+      "frames": 22,
+      "bundle_kb": 184.2,
+      "cap_kb": 300.0,
+      "pass": true
+    },
+    {
+      "dragon_id": "DRG_07",
+      "frames": 22,
+      "bundle_kb": 157.8,
+      "cap_kb": 300.0,
+      "pass": true
+    },
+    {
+      "dragon_id": "DRG_08",
+      "frames": 22,
+      "bundle_kb": 159.1,
+      "cap_kb": 300.0,
+      "pass": true
+    },
+    {
+      "dragon_id": "DRG_09",
+      "frames": 22,
+      "bundle_kb": 194.1,
+      "cap_kb": 300.0,
+      "pass": true
+    },
+    {
+      "dragon_id": "DRG_10",
+      "frames": 22,
+      "bundle_kb": 139.2,
+      "cap_kb": 300.0,
+      "pass": true
+    },
+    {
+      "dragon_id": "DRG_11",
+      "frames": 22,
+      "bundle_kb": 157.9,
+      "cap_kb": 300.0,
+      "pass": true
+    },
+    {
+      "dragon_id": "DRG_12",
+      "frames": 22,
+      "bundle_kb": 178.5,
+      "cap_kb": 300.0,
+      "pass": true
+    }
+  ]
+}
