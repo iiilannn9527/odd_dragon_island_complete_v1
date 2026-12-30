@@ -38,7 +38,7 @@ func apply_config(species_cfg: Dictionary, palette_cfg: Dictionary) -> void:
 
     # 3-stage scaling + Stage 1 cute oversized head proportion (x1.25)
     var stage_key := "stage_%d" % stage
-    var s: float = float(species_cfg.get("stage_scale", {}).get(stage_key, STAGE_SCALES.get(stage, 1.0))) * 0.42
+    var s: float = float(species_cfg.get("stage_scale", {}).get(stage_key, STAGE_SCALES.get(stage, 1.0))) * 0.56
     scale = Vector2(s, s)
     if _rig_instance:
         var head_bone := _rig_instance.get_node_or_null("Skeleton2D/RootBone/BodyBone/HeadBone")
