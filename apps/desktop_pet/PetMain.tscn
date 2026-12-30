@@ -1,23 +1,23 @@
 [gd_scene load_steps=7 format=3]
 
-[ext_resource type="Script" path="res://apps/desktop_pet/pet_main.gd" id="0"]
-[ext_resource type="Script" path="res://apps/desktop_pet/window_controller.gd" id="1"]
-[ext_resource type="Script" path="res://apps/desktop_pet/click_through.gd" id="2"]
-[ext_resource type="Script" path="res://core/rendering/dragon_rig.gd" id="3"]
-[ext_resource type="Script" path="res://apps/desktop_pet/pomodoro_hud.gd" id="4"]
-[ext_resource type="Shader" path="res://assets/shaders/dragon_palette.gdshader" id="5"]
+[ext_resource type="Script" path="res://apps/desktop_pet/pet_main.gd" id="1"]
+[ext_resource type="Script" path="res://apps/desktop_pet/window_controller.gd" id="2"]
+[ext_resource type="Script" path="res://apps/desktop_pet/click_through.gd" id="3"]
+[ext_resource type="Script" path="res://core/rendering/dragon_rig.gd" id="4"]
+[ext_resource type="Script" path="res://apps/desktop_pet/pomodoro_hud.gd" id="5"]
+[ext_resource type="Shader" path="res://assets/shaders/dragon_palette.gdshader" id="6"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_1"]
-shader = ExtResource("5")
+shader = ExtResource("6")
 
 [node name="PetMain" type="Node2D"]
-script = ExtResource("0")
-
-[node name="WindowController" type="Node" parent="."]
 script = ExtResource("1")
 
-[node name="ClickThrough" type="Node" parent="." node_paths=PackedStringArray("hit_polygon_node")]
+[node name="WindowController" type="Node" parent="."]
 script = ExtResource("2")
+
+[node name="ClickThrough" type="Node" parent="." node_paths=PackedStringArray("hit_polygon_node")]
+script = ExtResource("3")
 hit_polygon_node = NodePath("../HitArea")
 
 [node name="HitArea" type="Polygon2D" parent="."]
@@ -27,14 +27,14 @@ polygon = PackedVector2Array(24, 24, 396, 24, 396, 396, 24, 396)
 [node name="DragonRig" type="Node2D" parent="."]
 material = SubResource("ShaderMaterial_1")
 position = Vector2(210, 155)
-script = ExtResource("3")
+script = ExtResource("4")
 
 [node name="PomodoroHUD" type="Control" parent="."]
 offset_left = 36.0
 offset_top = 262.0
 offset_right = 384.0
 offset_bottom = 388.0
-script = ExtResource("4")
+script = ExtResource("5")
 
 [node name="Panel" type="PanelContainer" parent="PomodoroHUD"]
 layout_mode = 1
